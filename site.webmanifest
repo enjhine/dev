@@ -1,0 +1,53 @@
+{
+  "name": "Enjhine",
+  "short_name": "Enjhine",
+  "description": "Portal berita, edukasi, dan tools gratis tentang bisnis, keuangan, kesehatan, sains dan teknologi.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "id",
+  "dir": "ltr",
+  "theme_color": "#0a3a82",
+  "background_color": "#ffffff",
+  "categories": [
+    "news",
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/assets/android-chrome-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/android-chrome-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tools",
+      "url": "/tools/"
+    },
+    {
+      "name": "Finance",
+      "url": "/label/finance"
+    },
+    {
+      "name": "Sitemap",
+      "url": "/sitemap"
+    }
+  ]
+}
