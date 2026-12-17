@@ -47,6 +47,7 @@ const WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentC
 const CHEV = '<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 const waLink = (msg) => `https://wa.me/${CFG.wa}?text=${encodeURIComponent(msg)}`;
+const affLink = () => (CFG.aff && CFG.aff[0]) || waLink("Halo Enjhine Digital Service, saya ingin konsultasi gratis.");
 const svcUrl = (s) => `/layanan/${s.slug}/`;
 const catName = (c) => CATS[c];
 
@@ -139,7 +140,7 @@ function footer() {
 <div class="foot-bottom"><span>&copy; ${CFG.year} ${esc(CFG.name)}. Seluruh hak cipta dilindungi.</span><span><a href="/kebijakan-privasi/">Kebijakan Privasi</a><a href="/ads.txt">ads.txt</a></span></div>
 </div>
 </footer>
-<a class="wa-float" href="${waLink("Halo Enjhine Digital Service, saya ingin konsultasi gratis.")}" target="_blank" rel="noopener" aria-label="Konsultasi via WhatsApp">${WA_SVG}<span>Konsultasi WhatsApp</span></a>
+<a class="wa-float" href="${affLink()}" target="_blank" rel="sponsored noopener" data-aff="1" aria-label="Konsultasi via WhatsApp">${WA_SVG}<span>Konsultasi WhatsApp</span></a>
 <script src="/assets/js/main.js" defer></script>
 </body>
 </html>`;
@@ -181,7 +182,7 @@ const pfCard = (it) => `<article class="card pf" data-cat="${it.cat}"><div class
 
 const filterBar = (target, cats) => `<div class="filters" role="group" aria-label="Filter kategori" data-filter-group="${target}"><button type="button" class="chip" data-cat="all" aria-pressed="true">Semua</button>${cats.map((c) => `<button type="button" class="chip" data-cat="${c}" aria-pressed="false">${esc(CATS[c])}</button>`).join("")}</div>`;
 
-const ctaBanner = (h = "Konsultasi gratis sebelum memulai proyek", t = "Ceritakan tujuan bisnis Anda. Kami bantu memetakan langkah yang paling masuk akal, tanpa kewajiban.") => `<section class="cta-banner"><div class="container"><h2>${h}</h2><p>${t}</p><div class="acts"><a class="btn btn-cta" href="/kontak/#konsultasi">Konsultasi Gratis</a><a class="btn btn-light" href="${waLink("Halo Enjhine Digital Service, saya ingin konsultasi gratis.")}" target="_blank" rel="noopener">Chat WhatsApp</a></div></div></section>`;
+const ctaBanner = (h = "Konsultasi gratis sebelum memulai proyek", t = "Ceritakan tujuan bisnis Anda. Kami bantu memetakan langkah yang paling masuk akal, tanpa kewajiban.") => `<section class="cta-banner"><div class="container"><h2>${h}</h2><p>${t}</p><div class="acts"><a class="btn btn-cta" href="/kontak/#konsultasi">Konsultasi Gratis</a><a class="btn btn-light" href="${affLink()}" target="_blank" rel="sponsored noopener" data-aff="1">Chat WhatsApp</a></div></div></section>`;
 
 /* ---------- HOME ---------- */
 {

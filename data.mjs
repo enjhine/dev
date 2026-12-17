@@ -4,6 +4,14 @@ export const CFG = {
   name: "Enjhine Digital Service",
   wa: "6281234567890",                       // GANTI: nomor WhatsApp format 62xxxxxxxxxx
   waDisplay: "+62 812-3456-7890",
+  // Tombol "Konsultasi" diarahkan ke salah satu link afiliasi ini (dipilih acak di main.js).
+  // Link pertama = cadangan bila JavaScript nonaktif.
+  aff: [
+    "https://billing.exabytes.co.id/aff.php?aff=8303039",
+    "https://asia.cloudns.net/aff/id/482326",
+    "https://panel.niagahoster.co.id/ref/361770",
+    "https://www.seobility.net/?px=2&a_aid=5fc75c87d70c2",
+  ],
   email: "halo@enjhine.com",                 // GANTI jika berbeda
   address: "Yogyakarta, DI Yogyakarta, Indonesia",
   hours: "Senin – Sabtu, 09.00 – 17.00 WIB",
